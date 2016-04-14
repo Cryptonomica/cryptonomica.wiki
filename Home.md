@@ -13,7 +13,7 @@ protect it with password and never send it via Internet or public networks.
 
 2) Press "Register" button on our keys server and login with Google account.
 
-3) Upload your public OpenPGP Key and information about you.
+3) Upload your [public OpenPGP](Public-PGP-Key) Key and some information about you.
 
 4) Verify your uploaded key.
 
@@ -23,7 +23,7 @@ You can find find accredited notaries on our server.
 
 -----------------------------
 
-Using verified user's public key you can:
+Using verified user's [public key](Public-PGP-Key) you can:
 
 1. Verify his/her signature on contract or another legally binding documents.
 Signature done with verified key is considered as user's own signature on document in arbitration tribunal under [IACC Arbitration Rules](https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/IACC/IACC-Arbitration-Rules.EN.signed.md),
