@@ -1,1 +1,2 @@
-Welcome to the Cryptonomica wiki!
+## Welcome to the Cryptonomica wiki!
+
