@@ -5,7 +5,7 @@ How to start:
 1) Generate your OpenPGP keys using
 [recommended software](https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/IACC/IACC-Arbitration-Rules.EN.signed.md#recommended-pgp-software).
 
-[Public OpenPGP Key](Public-PGP-Key) should have one user ID with fist name, last name and user e-mail. E-mail in the key should be the same as in Google account, that You use to login to Cryptonomica server  (You can have Google account with any e-mail, or just use @gmail.com - remember you can have as many Google accounts as you want)
+[Public OpenPGP Key](Public-PGP-Key) should have one user ID with fist name, last name and user e-mail. E-mail in the key should be the same as in Google account, that you use to login to Cryptonomica server  (You can have Google account with any e-mail, or just use @gmail.com - remember you can have as many Google accounts as you want)
 
 We do not provide key generation, and never touch your private key,
 you should generate your key on device that only you have access to,
