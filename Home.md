@@ -40,6 +40,10 @@ providing online dispute resolution using modern information technologies.
 
 See also:
 
-[Frequently asked questions (FAQ)](faq)
+**[Frequently asked questions (FAQ)](faq)**
 
 --------------------------------------
+
+For notaries: 
+
+Please be advised, that you can refer to [Video manuals for notaries](../Video-Manuals-for-notaries)
