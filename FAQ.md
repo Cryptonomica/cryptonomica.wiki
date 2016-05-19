@@ -73,4 +73,6 @@ Now people and organizations are storing paper documents in huge, and making mas
 The transition to electronic documents brings a lot of advantages, and allows to economize a lot of time and money.
 This facilitates storage of documents (instead of rooms, cabinets and shelves - one disk or storage "in the cloud"), processing and systematization of documents (for electronic documents instant search, tagging, cataloging are possible), transfer of documents (e-mail works much faster then even DHL), document archiving (electronic documents can be easily copied with the and stored in multiple places).
 
+## Can we store and use OpenPGP key with secured hardware device? 
 
+Yes. We have clients, that use OpenPGP-compatible hardware devices, such as [YubiKey NEO](http://www.amazon.com/Yubico-Y-072-YubiKey-NEO/dp/B00LX8KZZ8/) 
