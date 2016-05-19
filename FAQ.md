@@ -76,3 +76,6 @@ This facilitates storage of documents (instead of rooms, cabinets and shelves - 
 ## Can we store and use OpenPGP key with secured hardware device? 
 
 Yes. We have clients, that use OpenPGP-compatible hardware devices, such as [YubiKey NEO](http://www.amazon.com/Yubico-Y-072-YubiKey-NEO/dp/B00LX8KZZ8/) 
+We would recommend using devices with open sourced code: [YubiKey NEO](http://www.amazon.com/Yubico-Y-072-YubiKey-NEO/dp/B00LX8KZZ8/), [Nitrokey](https://www.nitrokey.com/)
+
+On Yubikey-4 Please read this: https://plus.google.com/+KonstantinRyabitsev/posts/4a7RNxtt7vy 
