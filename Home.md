@@ -1,11 +1,15 @@
 ## Welcome to the Cryptonomica wiki!
 
-How to start (see also [Video Manuals for users](../Video-Manuals-for-users)):
+For the idea and project description see: [Cryptonomica White Paper](../Cryptonomica-White-Paper.md)
+
+-----------------------------
+
+**How to start** (see also [Video Manuals for users](../Video-Manuals-for-users.md)):
 
 1) Generate your OpenPGP keys using
 [recommended software](https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/IACC/IACC-Arbitration-Rules.EN.signed.md#recommended-pgp-software).
 
-[Public OpenPGP Key](Public-PGP-Key) should have one user ID with fist name, last name (first - first name, than last name, and exactly as in your passport) and user e-mail. E-mail in the key should be the same as in Google account, that you use to login to Cryptonomica server  (You can have [Google account](https://accounts.google.com/signupwithoutgmail) with any e-mail, or just use @gmail.com - remember you can have as many Google accounts as you want)
+[Public OpenPGP Key](../Public-PGP-Key.md) should have one user ID with fist name, last name (first - first name, than last name, and exactly as in your passport) and user e-mail. E-mail in the key should be the same as in Google account, that you use to login to Cryptonomica server  (You can have [Google account](https://accounts.google.com/signupwithoutgmail) with any e-mail, or just use @gmail.com - remember you can have as many Google accounts as you want)
 
 We do not provide key generation, and never touch your private key,
 you should generate your key on device that only you have access to,
@@ -13,7 +17,7 @@ protect it with password and never send it via Internet or public networks.
 
 2) Press "Register" button on our keys server and login with Google account.
 
-3) Upload your [public OpenPGP](Public-PGP-Key) Key and some information about you (birth-date - as in your passport)
+3) Upload your [public OpenPGP](../Public-PGP-Key.md) Key and some information about you (birth-date - as in your passport)
 
 4) Verify your uploaded key.
 
@@ -23,7 +27,7 @@ You can find find accredited notaries on our server.
 
 -----------------------------
 
-Using verified user's [public key](Public-PGP-Key) you can:
+Using verified user's [public key](../Public-PGP-Key.md) you can:
 
 1. Verify his/her signature on contract or another legally binding documents.
 Signature done with verified key is considered as user's own signature on document in arbitration tribunal under [IACC Arbitration Rules](https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/IACC/IACC-Arbitration-Rules.EN.signed.md),
@@ -33,17 +37,16 @@ and thus such contract, agreement or obligation will be legally recognizable and
 
 3. File a case for online dispute resolution in
 [The International Arbitration and Cryptography Centre (IACC)](https://international-arbitration.online) according to [IACC Arbitration Rules](https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/IACC/IACC-Arbitration-Rules.EN.signed.md).
-IACC is a permanent arbitration court registered in London, U.K.,
-providing online dispute resolution using modern information technologies.
+IACC is a permanent arbitration court registered in London, U.K., providing online dispute resolution using modern information technologies.
 
 -------------------------------------
 
 See also:
 
-**[Frequently asked questions (FAQ)](faq)**
+**[Frequently asked questions (FAQ)](../FAQ.md)**
 
 --------------------------------------
 
-For notaries: 
+For notaries:
 
-Please be advised, that you can refer to [Video manuals for notaries](../Video-Manuals-for-notaries)
+Please be advised, that you can refer to [Video manuals for notaries](../Video-Manuals-for-notaries.md)
