@@ -3,12 +3,18 @@
 www.cryptonomica.net
 
 ## Table of Contents
-<!-- MarkdownTOC depth=3 -->
+<!-- MarkdownTOC depth=7 -->
 
 - [How a digital signature works. Some technical details.](#how-a-digital-signature-works-some-technical-details)
 - [The identification of a public key as belonging to a particular user.](#the-identification-of-a-public-key-as-belonging-to-a-particular-user)
     - [The Problem](#the-problem)
     - [Our Solution](#our-solution)
+        - [Physical person \(natural person\)](#physical-person-natural-person)
+            - [Accredited public notary or an authorized officer of our company \(*implemented\)](#accredited-public-notary-or-an-authorized-officer-of-our-company-implemented)
+            - [Any public notary \(*to be implemented\)](#any-public-notary-to-be-implemented)
+            - [Online identity verification \(*to be implemented\)](#online-identity-verification-to-be-implemented)
+            - [Using his digital signature from one of the recognized digital signature services \(*to be implemented\)](#using-his-digital-signature-from-one-of-the-recognized-digital-signature-services-to-be-implemented)
+        - [Legal person \(legal entity\) i.e. companies, organizations \(*to be implemented\)](#legal-person-legal-entity-ie-companies-organizations-to-be-implemented)
 - [Legal aspects and international arbitration.](#legal-aspects-and-international-arbitration)
     - [Verification of digital signatures in transactions and in dispute resolution.](#verification-of-digital-signatures-in-transactions-and-in-dispute-resolution)
     - [The Apostille Convention](#the-apostille-convention)
@@ -26,11 +32,20 @@ www.cryptonomica.net
     - [Social networks](#social-networks)
 - [Design of the company.](#design-of-the-company)
     - [The Team](#the-team)
+        - [Co-founders](#co-founders)
     - [Legal entity](#legal-entity)
 - [Appendixes](#appendixes)
     - [Competitors](#competitors)
+        - [Electronic signature providers](#electronic-signature-providers)
+        - [Digital signature keys storage and identity verification](#digital-signature-keys-storage-and-identity-verification)
+        - [Bitcoin escrow and arbitration](#bitcoin-escrow-and-arbitration)
+        - [International arbitration](#international-arbitration)
     - [Why OpenPGP?](#why-openpgp)
     - [Recommended OpenPGP software for users](#recommended-openpgp-software-for-users)
+        - [Kleopatra \(Linux, Windows\)](#kleopatra-linux-windows)
+        - [GPG Suite \(Mac\)](#gpg-suite-mac)
+        - [Enigmail \(Linux, Windows, Mac\)](#enigmail-linux-windows-mac)
+        - [Email clients supporting PGP/GPG](#email-clients-supporting-pgpgpg)
     - [Docs, manuals, further reading](#docs-manuals-further-reading)
     - [Companies providing document processing and storage services \(records management\)](#companies-providing-document-processing-and-storage-services-records-management)
 
