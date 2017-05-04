@@ -1,4 +1,4 @@
-*Web platform and legal framework for identity proof / KYC, digital signatures and online dispute resolution*
+*The global database of verified identities with service for signing electronic documents and online dispute resolution*
 
 www.cryptonomica.net
 
