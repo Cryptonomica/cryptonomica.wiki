@@ -274,7 +274,6 @@ Verification data entered in the verification process will not be published publ
 
 In the future user can use for key verification digital signature/key from another key service (currently we are researching [e-Estonia](http://en.wikipedia.org/wiki/E-Estonia))
 
-
 ####  Legal person (legal entity) i.e. companies, organizations (*to be implemented)
 
 From security reasons, it should be no signatures of legal person per se.
