@@ -21,8 +21,9 @@ www.cryptonomica.net
     - [The U.N. Convention on the Recognition and Enforcement of Foreign Arbitral Awards, also known as the New York Convention 1958](#the-un-convention-on-the-recognition-and-enforcement-of-foreign-arbitral-awards-also-known-as-the-new-york-convention-1958)
     - [Accreditation of lawyers, and certification of documents in arbitral proceeding using lawyer's digital signature \(*to be implemented\)](#accreditation-of-lawyers-and-certification-of-documents-in-arbitral-proceeding-using-lawyers-digital-signature-to-be-implemented)
     - [The experience of on-line arbitration proceedings.](#the-experience-of-on-line-arbitration-proceedings)
-- [Bitcoin Escrow-like Service \(*implemented\).](#bitcoin-escrow-like-service-implemented)
-- [Workflow for Bitcoin users.](#workflow-for-bitcoin-users)
+- [Bitcoin or Ethereum Escrow-like Service.](#bitcoin-or-ethereum-escrow-like-service)
+- [Work-flow for cryptocurrency and blockchain users \(Bitcoin, Ethereum\)](#work-flow-for-cryptocurrency-and-blockchain-users-bitcoin-ethereum)
+    - [Planned solution for identity proof for Ethereum accounts.](#planned-solution-for-identity-proof-for-ethereum-accounts)
 - [Server Architecture](#server-architecture)
 - [Desktop Application](#desktop-application)
 - [Intellectual Property](#intellectual-property)
@@ -360,7 +361,7 @@ We have did several pilot arbitration proceedings, in the arbitral tribunal regi
 
 See [Video](https://www.youtube.com/watch?v=oITyQTWyBhw ) - of real arbitration proceedings, resulting the award signed with digital signature, that has been recognized under New York Convention 1958.
 
-## Bitcoin Escrow-like Service (*implemented).
+## Bitcoin or Ethereum Escrow-like Service.
 
 The ability to quickly resolve disputes using electronic documents we can use to provide services as an intermediary (like escrow) in transactions with Bitcoin using multi-signature accounts. Multi-signature accounts have been recently added to Bitcoin software and they provide a completely new level of safety in operations with Bitcoin (see [Bitcoin Multisig Wallet: The Future of Bitcoin](https://bitcoinmagazine.com/articles/multisig-future-bitcoin-1394686504))
 They can be used as for creating services like documentary letters of credit in traditional banking.
@@ -369,7 +370,10 @@ Currently such service is technically possible, but relevant legal procedures ar
 
 The most known implementation of such service is [Bitrated](https://www.bitrated.com), but despite good web site, the legal aspects and procedure are completely ignored (no qualifications requirements for intermediaries, lack of written procedures, rules of evidence etc.)
 
-## Workflow for Bitcoin users.
+Another and more advanced option is to use smart contracts on the Ethereum blockchain. Our team has practical experience in programming smart contracts on Ethereum.
+
+
+## Work-flow for cryptocurrency and blockchain users (Bitcoin, Ethereum)
 
 In Bitcoin recommended and common practice, implemented by default in popular software, is to use a new account for each transaction, and accordingly to set to zero the account when making any transaction from this account for any amount (the remainder is transferred to the new owner's account) - this is because despite accounts can be anonymous, all accounts are open and transparent in the blockchain (public ledger of all accounts).
 
@@ -380,6 +384,29 @@ If there is a database of verified public keys, we have convenient technical and
 And in case of need, there is a technical possibility to verify signer of the invoice, and the possibility to decide the difference, and get a legally enforceable decision.
 
 And it is also possible to conclude agreements for the use of multi-signature accounts.
+
+### Planned solution for identity proof for Ethereum accounts.
+
+'Ethereum Identity Proof' - working smart contract code on:
+https://github.com/Cryptonomica/Ethereum-IdentityProof
+
+How it should work for users?
+
+1. Ethereum account sends to smart contract a request for verification, in this request he/she sends a fingerprint of his OpenPGP key verified by an accredited notary (from cryptonomica.net). There are already two working notaries in Tel-Aviv for this.
+
+2. This smart contracts sends back a string (unique and unpredictable) to sign.
+
+3. Account owner signs this string with his OpenPGP key and sends back to smart-contract. And this signed string will be stored in smart contract.
+
+4.Information about verification is public visible - who needs to check can download notary verified public key from cryptonomica.net and check if owner of stated Ethereum accounts is also known owner of notary verified OpenPGP key.
+
+5. This can be used for legal binding and legally recognizable smart-contracts - with arbitration clause according to [IACC Arbitration Rules](http://bit.ly/IACC-Arbitration-Rules), like in [Bylaws of CoinOffering Ltd](https://github.com/CoinOffering/Bylaws/blob/master/scan-registered-bylaws-public.pdf).
+
+Technical part:
+
+1. Smart contract on Ethereum blockchain (Solidity), see working smart contract code on https://github.com/Cryptonomica/Ethereum-IdentityProof
+
+2. Dapp for working with smart contract via Mist Browser (Web3.js, AngularJS, Truffle), especially for parsing keys and signatures from smart contract - using OpenPGP.js, kbpgp.js, some code examples see on https://ageyev.github.io/crypto/openpgp/ and on https://github.com/ageyev/ageyev.github.io/blob/master/crypto/openpgp/app.js
 
 ## Server Architecture
 
