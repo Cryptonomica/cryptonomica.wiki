@@ -12,7 +12,7 @@ www.cryptonomica.net
         - [Physical person \(natural person\)](#physical-person-natural-person)
             - [Accredited public notary or an authorized officer of our company \(*implemented\)](#accredited-public-notary-or-an-authorized-officer-of-our-company-implemented)
             - [Any public notary \(*to be implemented\)](#any-public-notary-to-be-implemented)
-            - [Online identity verification \(*to be implemented\)](#online-identity-verification-to-be-implemented)
+            - [Online identity verification \(*implemented\)](#online-identity-verification-implemented)
             - [Using his digital signature from one of the recognized digital signature services \(*to be implemented\)](#using-his-digital-signature-from-one-of-the-recognized-digital-signature-services-to-be-implemented)
         - [Legal person \(legal entity\) i.e. companies, organizations \(*to be implemented\)](#legal-person-legal-entity-ie-companies-organizations-to-be-implemented)
 - [Legal aspects and international arbitration.](#legal-aspects-and-international-arbitration)
@@ -224,6 +224,8 @@ To process verification user have to visit notary personally with his passport.
 
 Network of accredited notaries is self-expanded as notary already accredited can provide accreditation to another public notary (for this he have to certify and store notary license of new accredited notary)
 
+Currently verification in person provided by public notaries in Tel Aviv and Kyiv, and by Cryptonomica officers in New York and Moscow.
+
 ##### Any public notary (*to be implemented)
 
 We can use the fact that a key is simply a character set, that can be printed on a paper, to which we can apply some legal manipulations: it should be hand-signed at a public notary, certified with an Apostille (internationally recognized under Apostille Convention), and after that mailed to us, and stored in paper form in our depository and verified in case of need by an expertise.
@@ -245,22 +247,28 @@ If required by the legislation in this jurisdiction, the document may be accompa
 We receive a document, put it in the depository, put scanned copy of paper document to database and mark the key in the on-line database as 'verified'.
 For the first time our company can process and store documents by our own staff, with an increase in the volume of documents processed we plan to outsource scanning, and storing documents. (see. Appendix: ["Companies providing document processing and storage services \(records management\)"](#companies-providing-document-processing-and-storage-services-records-management))
 
-##### Online identity verification (*to be implemented)
+##### Online identity verification (*implemented)
 
 The procedure for online identity verification is as following:
 
 1. User logs in on web-site using his/her Google account (as explained above)
 
-2. User makes a payment for verification. First name and last name in credit card have to be exactly the same as fist name and last name in key certificate.
+2. User uploads two personal identifications documents. First: passport, this have to be passport with information on English (the one you use to get visas). Second: another document containing users's photo, first and last name in English and birth date, preferably driving licence. Documents have to be in color, and in good quality. Images in formats .jpeg, .png, .gif accepted.
 
-3. We bill a needed sum from the card, and in payment details give a verification code, that user can see on his card statement next to or near the charge amount. To confirm his identity user has to provide this verification code on web-site.
+3. User records short video using his webcam, where reads provided verification text. Video have to be in color and in good quality of sound and image, that allows any person easily recognize person on video.
 
-4. User have to upload a color copy of his passport.
+4. We verify user's phone number. User put his phone number in international format into form, and send to server. Than user receives sms-message with code in it, and have to provide this code to proceed with verification.
 
-5. User have to record with his webcam and upload a short video, where: 1) his/her face have to be recognizable, 2) he/she shows the same passport that was uploaded, 3) he/she have to say some words provided by server. This words are different each time and have validity term (~10 min), so we know video was recorded right after this word have been randomly chosen by server.
-(option: these words can be send to user mobile phone via SMS)
+5. User has to pay for verification with the credit card with the same first and last name as in his/her key (key certificate) and in provided passport.
 
-6. Our officer checks entered data (passport, recorded video etc.) and marks user's key certificate as 'verified'
+6. User have to check credit card bank statement and find description for charge for key verification, it looks like: 'CRYPTONOMICA 6691170'. The last 7 digits is unique code, and user has to enter this code on our web-site to prove that he/she is a legitimate owner of the credit card
+
+7. We also record and keep information about user's IP address, country and region, Internet provider, browser and OS used in verification process.
+
+8. All entered and recorded information have to be manually verified by our compliance officers, and, in case of need, we may ask user to provide additional verification data and/or short video-conference call via Skype or other program for video-conferences. We reserve the right, at our discretion, without explanation of reasons, to refuse to verify the key to any user (in this case payment will be refunded)
+
+
+Verification data entered in the verification process will not be published publicly, these data will be available only to: 1) employees of our company, or persons associated with the company, or having a service contract with the company 2) accredited notaries, 3) arbitrators of the arbitration court when resolving disputes involving a person whose key is verified. User can, at his/her discretion, grant access to data entered during verification to other users of the service, or withdraw such access.
 
 ##### Using his digital signature from one of the recognized digital signature services (*to be implemented)
 
