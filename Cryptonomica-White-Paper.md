@@ -586,6 +586,7 @@ GnuPG encryption support has been integrated into [KMail](https://www.kde.org/ap
 
 [How To Use GPG to Encrypt and Sign Messages on an Ubuntu 12.04 VPS](https://www.digitalocean.com/community/tutorials/how-to-use-gpg-to-encrypt-and-sign-messages-on-an-ubuntu-12-04-vps)
 
+[gpg2 - Linux man page](https://linux.die.net/man/1/gpg2)
 
 ### Companies providing document processing and storage services (records management)
 
