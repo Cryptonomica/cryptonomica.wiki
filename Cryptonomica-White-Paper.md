@@ -3,7 +3,7 @@
 www.cryptonomica.net
 
 ## Table of Contents
-<!-- MarkdownTOC depth=7 -->
+<!-- MarkdownTOC -->
 
 - [How a digital signature works. Some technical details.](#how-a-digital-signature-works-some-technical-details)
 - [The identification of a public key as belonging to a particular user.](#the-identification-of-a-public-key-as-belonging-to-a-particular-user)
@@ -51,6 +51,7 @@ www.cryptonomica.net
     - [Companies providing document processing and storage services \(records management\)](#companies-providing-document-processing-and-storage-services-records-management)
 
 <!-- /MarkdownTOC -->
+
 
 ## How a digital signature works. Some technical details.
 
@@ -254,7 +255,7 @@ The procedure for online identity verification is as following:
 
 1. User logs in on web-site using his/her Google account (as explained above)
 
-2. User uploads two personal identifications documents. First: passport, this have to be passport with information on English (the one you use to get visas). Second: another document containing users's photo, first and last name in English and birth date, preferably driving licence. Documents have to be in color, and in good quality. Images in formats .jpeg, .png, .gif accepted.
+2. User uploads two personal identifications documents. First: passport, this have to be passport with information on English (the one you use to get visas). Second: another document containing user's photo, first and last name in English and birth date, preferably driving license. Documents have to be in color, and in good quality. Images in formats .jpeg, .png, .gif accepted.
 
 3. User records short video using his webcam, where reads provided verification text. Video have to be in color and in good quality of sound and image, that allows any person easily recognize person on video.
 
@@ -361,6 +362,8 @@ We have did several pilot arbitration proceedings, in the arbitral tribunal regi
 
 See [Video](https://www.youtube.com/watch?v=oITyQTWyBhw ) - of real arbitration proceedings, resulting the award signed with digital signature, that has been recognized under New York Convention 1958.
 
+We also have published some (depersonalized) arbitral awards (decision) from resolved cases online: [github.com/Cryptonomica/arbitration-rules/tree/master/awards](https://github.com/Cryptonomica/arbitration-rules/tree/master/awards)
+
 ## Bitcoin or Ethereum Escrow-like Service.
 
 The ability to quickly resolve disputes using electronic documents we can use to provide services as an intermediary (like escrow) in transactions with Bitcoin using multi-signature accounts. Multi-signature accounts have been recently added to Bitcoin software and they provide a completely new level of safety in operations with Bitcoin (see [Bitcoin Multisig Wallet: The Future of Bitcoin](https://bitcoinmagazine.com/articles/multisig-future-bitcoin-1394686504))
@@ -388,25 +391,24 @@ And it is also possible to conclude agreements for the use of multi-signature ac
 ### Planned solution for identity proof for Ethereum accounts.
 
 'Ethereum Identity Proof' - working smart contract code on:
-https://github.com/Cryptonomica/Ethereum-IdentityProof
+
+https://github.com/Cryptonomica/Ethereum-IdentityProof (prototype)
+
+https://github.com/Cryptonomica/Ethereum-IdentityVerification (in testing, deployed on Rinkeby TestNet: https://rinkeby.etherscan.io/address/0x001672c61A3cE56d0599A81f2F28103A891a1A39 )
 
 How it should work for users?
 
-1. Ethereum account sends to smart contract a request for verification, in this request he/she sends a fingerprint of his OpenPGP key verified by an accredited notary (from cryptonomica.net). There are already two working notaries in Tel-Aviv for this.
+1. Ethereum account sends to smart contract a request for verification, in this request he/she sends a fingerprint of his OpenPGP key verified by cryptonomica.net
 
-2. This smart contracts sends back a string (unique and unpredictable) to sign.
+2. This smart contracts creates and sends back a string to sign
+(like: 'I hereby confirm that the address 0xdbb8b647497fc2dc4b9280b8ce505253129f12fd is my Ethereum address')
 
-3. Account owner signs this string with his OpenPGP key and sends back to smart-contract. And this signed string will be stored in smart contract.
+3. Account owner signs this string with his OpenPGP key (online on our website or using desktop software) and sends back to smart-contract.
+And this signed string will be stored in smart contract along with user data such as name, surname, date of birth, citizenship. This will allow other smart contracts to automatically receive and process information about account owners on the Ethereum blockchain. We also plan to add other information, such as information of a person's accreditation as a qualified investor (in cooperation with licensed lawyers in relevant jurisdictions).
 
-4.Information about verification is public visible - who needs to check can download notary verified public key from cryptonomica.net and check if owner of stated Ethereum accounts is also known owner of notary verified OpenPGP key.
+4.Information about verification is publicly visible - who needs to check can download notary verified public key from cryptonomica.net and check if owner of stated Ethereum accounts is also known owner of notary verified OpenPGP key.
 
 5. This can be used for legal binding and legally recognizable smart-contracts - with arbitration clause according to [IACC Arbitration Rules](http://bit.ly/IACC-Arbitration-Rules), like in [Bylaws of CoinOffering Ltd](https://github.com/CoinOffering/Bylaws/blob/master/scan-registered-bylaws-public.pdf).
-
-Technical part:
-
-1. Smart contract on Ethereum blockchain (Solidity), see working smart contract code on https://github.com/Cryptonomica/Ethereum-IdentityProof
-
-2. Dapp for working with smart contract via Mist Browser (Web3.js, AngularJS, Truffle), especially for parsing keys and signatures from smart contract - using OpenPGP.js, kbpgp.js, some code examples see on https://ageyev.github.io/crypto/openpgp/ and on https://github.com/ageyev/ageyev.github.io/blob/master/crypto/openpgp/app.js
 
 ## Server Architecture
 
@@ -416,7 +418,7 @@ See an article (in Russian) [Google Cloud Endpoints on Java](http://habrahabr.ru
 
 We use some Google services and APIs provided with GAE and Google Cloud Endpoints, in particular for e-mail and user authentication using an @gmail account (including the possibility of two-factor authentication).
 
-The backend is implemented in Java. To work with the PGP on the server we use a free library [Bouncy Castle Crypto APIs](https://www.bouncycastle.org/docs/pgdocs1.5on/), see an article by Viktor Ageyev (in Russian)[PGP with Bouncy Castle Cryptography Library on Java](https://habrahabr.ru/post/274779/)
+The back-end is implemented in Java. To work with the PGP on the server we use a free library [Bouncy Castle Crypto APIs](https://www.bouncycastle.org/docs/pgdocs1.5on/), see an article by Viktor Ageyev (in Russian)[PGP with Bouncy Castle Cryptography Library on Java](https://habrahabr.ru/post/274779/)
 
 The choice between GAE Python and GAE Java made in favor of Java, due to the existence of the Bouncy Castle library (acceptable implementation of PGP/GPG in pure Python is missing, and GAE does not allow the use of libraries in C or installing [GnuPG](https: //www.gnupg.org /) to the server)
 
@@ -430,11 +432,13 @@ For front end of the web site we use JavaScript-framework [AngularJS](https://an
 
 * [ngProgress]( https://github.com/victorbjelkholm/ngprogress)
 
+* and others
+
 and CSS/JavaScript Framework [Bootstrap](http://getbootstrap.com/) version [4](http://v4-alpha.getbootstrap.com/)
 
-Use of Google Endpoints makes possible in the future creating another clients for server (for example Desktop Application, Android etc.)
+OpenPGP functions (key generation, parsing keys, signing and encrypting text, signatures verification) on front-end are implemented using [OpenPGP.js](https://openpgpjs.org)
 
-Server in in testing mode (with mock-up database) works on www.cryptonomica.work
+Use of Google Endpoints makes possible in the future creating another clients for server (for example Desktop Application, Android etc.)
 
 Code is open sourced and published on: https://github.com/Cryptonomica
 
@@ -458,9 +462,9 @@ Trade mark ["Cryptonomica"](https://www.ipo.gov.uk/tmcase/Results/1/UK0000312712
 
 ## Planned sources of income, prices.
 
-1. Fees for key verification: 100$ for 1 year, 200$ for 2 years
+1. Fees for key verification.
 
-2. Fee for authorization of physical person as representative of legal person: the same as for key verification
+2. Fee for authorization of physical person as representative of legal person
 
 3. Arbitration fee, including escrow-like service using multi-signature accounts in Bitcoin: ~ 3% of claim, but not less than 1000$, can be lowered for some cases by registrar of the IACC.
 
