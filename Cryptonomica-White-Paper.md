@@ -394,7 +394,7 @@ And it is also possible to conclude agreements for the use of multi-signature ac
 
 https://github.com/Cryptonomica/Ethereum-IdentityProof (prototype)
 
-https://github.com/Cryptonomica/Ethereum-IdentityVerification (in testing, deployed on Rinkeby TestNet: https://rinkeby.etherscan.io/address/0x001672c61A3cE56d0599A81f2F28103A891a1A39 )
+https://github.com/Cryptonomica/Ethereum-IdentityVerification (in testing, deployed on Rinkeby TestNet: https://rinkeby.etherscan.io/address/0xb9ffed00f17De4CDA41bF30bBe0E11B78E3A2c57 )
 
 How it should work for users?
 
