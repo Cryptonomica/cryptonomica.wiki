@@ -30,13 +30,18 @@ You can find find accredited notaries on our server.
 Using verified user's [public key](Public-PGP-Key) you can:
 
 1. Verify his/her signature on contract or another legally binding documents.
-Signature done with verified key is considered as user's own signature on document in arbitration tribunal under [IACC Arbitration Rules](https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/IACC/IACC-Arbitration-Rules.EN.signed.md),
+Signature done with verified key is considered as user's own signature on document in arbitration tribunal under [Cryptonomica Arbitration Rules](https://github.com/Cryptonomica/arbitration-rules/),
 and thus such contract, agreement or obligation will be legally recognizable and enforceable in all counties - parties of [The New York Convention 1958](http://en.wikisource.org/wiki/Convention_on_the_Recognition_and_Enforcement_of_Foreign_Arbitral_Awards) (currently [156](http://en.wikipedia.org/wiki/Convention_on_the_Recognition_and_Enforcement_of_Foreign_Arbitral_Awards#Parties_to_the_Convention))
 
 2. Encrypt a message (any file) to key's owner, that only he/she can decrypt it.
 
 3. File a case for online dispute resolution in according to [Cryptonomica Arbitration Rules](https://github.com/Cryptonomica/arbitration-rules/).
 Cryptonomica is a permanent arbitration court registered in London, U.K., providing online dispute resolution using modern information technologies.
+
+
+-------------------------------------
+
+See:  [Cryptonomica identity verification service description](CRYPTONOMICA-Identity-Verification.md)
 
 -------------------------------------
 
