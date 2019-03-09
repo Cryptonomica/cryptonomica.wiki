@@ -35,9 +35,8 @@ and thus such contract, agreement or obligation will be legally recognizable and
 
 2. Encrypt a message (any file) to key's owner, that only he/she can decrypt it.
 
-3. File a case for online dispute resolution in
-[The International Arbitration and Cryptography Centre (IACC)](https://international-arbitration.online) according to [IACC Arbitration Rules](https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/IACC/IACC-Arbitration-Rules.EN.signed.md).
-IACC is a permanent arbitration court registered in London, U.K., providing online dispute resolution using modern information technologies.
+3. File a case for online dispute resolution in according to [Cryptonomica Arbitration Rules](https://github.com/Cryptonomica/arbitration-rules/).
+Cryptonomica is a permanent arbitration court registered in London, U.K., providing online dispute resolution using modern information technologies.
 
 -------------------------------------
 
