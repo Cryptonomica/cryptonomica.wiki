@@ -41,7 +41,7 @@ Cryptonomica is a permanent arbitration court registered in London, U.K., provid
 
 -------------------------------------
 
-See:  [Cryptonomica identity verification service description](CRYPTONOMICA-Identity-Verification.md)
+See:  [Cryptonomica identity verification service description](CRYPTONOMICA-Identity-Verification)
 
 -------------------------------------
 
