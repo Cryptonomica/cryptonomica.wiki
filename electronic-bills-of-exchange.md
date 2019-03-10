@@ -1,5 +1,7 @@
+Electronic bills of exchange and promissory notes on blockchain 
+===============================================================
 
-# Short description of the idea: 
+## Short description of the idea: 
 
 We can imagine a smart contract in witch has implemented all the requirements of an 'instrument' as defined in Geneva Convention ( https://www.jus.uio.no/lm/bills.of.exchange.and.promissory.notes.convention.1930/doc.html ) or of an 'order in writing' as defined in U.K. Bills of Exchange Act 1882 (http://www.legislation.gov.uk/ukpga/Vict/45-46/61/contents), together with the Cryptonomica arbitration clause (https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/Cryptonomica/Cryptonomica-Arbitration-Rules.EN.clearsigned.md#model-arbitration-clause-for-contracts) 
 
@@ -35,14 +37,14 @@ See also:
 
 https://www.facebook.com/viktor.ageyev/posts/10219075225535322 (very interesting discussion in Ukrainian and partly in Russian)
 
-# Legal part 
+## Legal part 
 
-## International Law 
+### International Law 
 
 Legal issues relating to the use of electronic transferable records (UNCITRAL, 9-13 December 2013) : 
 https://documents-dds-ny.un.org/doc/UNDOC/LTD/V13/868/26/PDF/V1386826.pdf 
 
-### Convention providing a Uniform Law for Bills of Exchange and Promissory Notes (Geneva, 7 June 1930)
+#### Convention providing a Uniform Law for Bills of Exchange and Promissory Notes (Geneva, 7 June 1930)
 
 status: 
 
@@ -60,11 +62,11 @@ https://www.jus.uio.no/lm/bills.of.exchange.and.promissory.notes.convention.1930
 
 >  "A bill of exchange contains: 1. The term 'bill of exchange' inserted in the body of the instrument and expressed in the language employed in drawing up the instrument;"
 
-### Convention for the Settlement of Certain Conflicts of Laws in Connection with Bills of Exchange and Promissory Notes 
+#### Convention for the Settlement of Certain Conflicts of Laws in Connection with Bills of Exchange and Promissory Notes 
 
 text: https://www.jus.uio.no/english/services/library/treaties/09/9-03/exchange-notes.xml 
 
-### The United Nations Convention on the Use of Electronic Communications in International Contracts (the "Electronic Communications Convention", or ECC) 
+#### The United Nations Convention on the Use of Electronic Communications in International Contracts (the "Electronic Communications Convention", or ECC) 
 
 information: 
 
@@ -78,7 +80,7 @@ https://treaties.un.org/Pages/ViewDetails.aspx?src=IND&mtdsg_no=X-18&chapter=10&
 
 http://www.uncitral.org/uncitral/en/uncitral_texts/electronic_commerce/2005Convention_status.html
 
-## U.K. 
+### U.K. 
 
 [Bills of Exchange Act 1882](http://www.legislation.gov.uk/ukpga/Vict/45-46/61/contents)
 
@@ -90,14 +92,14 @@ http://www.uncitral.org/uncitral/en/uncitral_texts/electronic_commerce/2005Conve
 
 'The negotiable cow': https://en.wikipedia.org/wiki/Board_of_Inland_Revenue_v_Haddock  
 
-## Germany 
+### Germany 
 
 Eckpunkte für die regulatorische Behandlung von elektronischen Wertpapieren und Krypto-Token: 
 https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Internationales_Finanzmarkt/2019-03-08-eckpunkte-elektronische-wertpapiere.html 
 
 https://de.wikipedia.org/wiki/Wechsel_(Urkunde)
 
-## U.S. 
+### U.S. 
 
 [Uniform Commercial Code › U.C.C. - ARTICLE 3 - NEGOTIABLE INSTRUMENTS (2002) › PART 1. GENERAL PROVISIONS AND DEFINITIONS › § 3-104. NEGOTIABLE INSTRUMENT](https://www.law.cornell.edu/ucc/3/3-104 )
 
@@ -121,7 +123,7 @@ https://de.wikipedia.org/wiki/Wechsel_(Urkunde)
 
 > (f) "Check" means (i) a draft, other than a documentary draft, payable on demand and drawn on a bank or (ii) a cashier's check or teller's check. An instrument may be a check even though it is described on its face by another term, such as "money order."
 
-## Singapore 
+### Singapore 
 
 Law: https://sso.agc.gov.sg/Act/ETA2010 - art 4(1)
 
@@ -133,15 +135,15 @@ First schedule, p 2:
 
 _In short: electronic bills of exchange are not allowed in Singapore_
 
-## Australia 
+### Australia 
 
 Gamertsfelder, Leif "Electronic Bills of Exchange: Will the Current Law Recognise Them?", 1998, UNSWLawJl 50; (1998) 21(2) UNSW Law Journal 566 http://www.austlii.edu.au/au/journals/UNSWLJ/1998/50.html 
 
-## China 
+### China 
 
 ICBC (China Bank) Moves Aggressively on Electronic Bill of Exchange Business : http://www.icbc.com.cn/ICBC/ICBC%20NEWS/icbc%20moves%20aggressively%20on%20electronic%20bill%20of%20exchange%20business.htm  
  
-## Ukraine 
+### Ukraine 
 
 [Закон України "Про обіг векселів в Україні](http://search.ligazakon.ua/l_doc2.nsf/link1/T012374.html)
 
@@ -156,7 +158,7 @@ In short: _Ukrainian legislation allows electronic bills of exchange and promiss
 See also: 
 https://www.facebook.com/viktor.ageyev/posts/10219075225535322 (very interesting discussion in Ukrainian and partly in Russian)
 
-## Russia 
+### Russia 
 
 [Женевская конвенция 1930 года, имеющая целью разрешение некоторых коллизий законов о переводных и простых векселях](http://docs.cntd.ru/document/1900741)
 
@@ -168,6 +170,6 @@ https://www.facebook.com/viktor.ageyev/posts/10219075225535322 (very interesting
 
 [Постановление Пленума Верховного Суда РФ N 3, Пленума ВАС РФ N 1 от 05.02.1998 (ред. от 27.12.2016) "О некоторых вопросах применения Федерального закона "О переводном и простом векселе"](http://www.consultant.ru/document/cons_doc_LAW_18029/)
 
-## See also: 
+### See also: 
 
 [Code Is Not Law: The Legal Background for Trade Finance Using Blockchain. R3 Reportswith Shearman & Sterling LLP and BAFT](https://www.r3.com/wp-content/uploads/2018/07/Code_Is_Not_Law_R3_2_3.pdf)
