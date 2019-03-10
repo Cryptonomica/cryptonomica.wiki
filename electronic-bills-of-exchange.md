@@ -1,0 +1,173 @@
+
+# Short description of the idea: 
+
+We can imagine a smart contract in witch has implemented all the requirements of an 'instrument' as defined in Geneva Convention ( https://www.jus.uio.no/lm/bills.of.exchange.and.promissory.notes.convention.1930/doc.html ) or of an 'order in writing' as defined in U.K. Bills of Exchange Act 1882 (http://www.legislation.gov.uk/ukpga/Vict/45-46/61/contents), together with the Cryptonomica arbitration clause (https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/Cryptonomica/Cryptonomica-Arbitration-Rules.EN.clearsigned.md#model-arbitration-clause-for-contracts) 
+
+This smart contract can define: 
+
+* The name of the person who is to pay (drawee). We need a function 'accept', that provides a (digital) signature of the drawee. 
+* The person who issues the bill (drawer). And with blockchain we have a (digital signature) of this person. 
+* The name of the person to whom or to whose order payment is to be made. 
+(These persons can be presented by address on the blockchain and identified via Cryptonomica.net It should be also stated if he/she is just a physical person, or acts in behalf of a legal person) 
+* Sum to pay, which can be expressed in 1) fiat money, 2) cryptocurrency (ETH), or 3) cryptocurrency at the rate at the exchange rate for fiat currency at the time of payment. If a payment has to be made in cryptocurrency, the person to whom payment is to be made can be represented just by ETH address (payment is public and self-evident)
+
+We also should provide a function for an endorsement. Technically it can be the same as 'transfer' in ERC20 (https://eips.ethereum.org/EIPS/eip-20) token standard. 
+It probably better to make endorsements "without recourse", so we can unify bills/notes and make them more convenient for circulation.  In a smart contract we can make other forms of endorsements technically impossible.
+
+We are going to put this in smart conract: 
+
+```solidity
+
+string public description = "Every token (ERC20) in this smart contract is a bill of exchange in blank - payable to bearer (bearer is the Ethereum address witch holds the tokens), but not to order - that means no endorsement possible (not to be written on token nor on an allonge) and the token holder can only transfer the token (bill of exchange in blank) itself using transfer or transferFrom functions in this smart contract. In the case of the Ethereum blockchain fork, the blockchain that has the highest hashrate is considered valid, and all others are not considered a valid registry"; 
+                
+string public order = "pay to bearer (tokenholder), but not to order, the sum defined for each token";
+                
+string public arbitrationAgreement =
+                    "Any dispute, controversy or claim arising out of or relating to this bill of exchange, including invalidity thereof and payments based on this bill, shall be settled by arbitration in accordance with the Cryptonomica Arbitration Rules (https://github.com/Cryptonomica/arbitration-rules) in the version in effect at the time of the filing of the claim";
+
+```
+
+See also: 
+
+[Description of the idea for the Global Legal Hackathon 2019 (Israel)](https://www.facebook.com/viktor.ageyev/posts/10219013599714715)
+
+[Cryptonomica presentation of the electronic bills of exchange on blockchain idea on the Global Legal Hackathon 2019 (Israel)](https://www.facebook.com/viktor.ageyev/posts/1021905039475456)
+
+https://www.facebook.com/viktor.ageyev/posts/10219075225535322 (very interesting discussion in Ukrainian and partly in Russian)
+
+# Legal part 
+
+## International Law 
+
+Legal issues relating to the use of electronic transferable records (UNCITRAL, 9-13 December 2013) : 
+https://documents-dds-ny.un.org/doc/UNDOC/LTD/V13/868/26/PDF/V1386826.pdf 
+
+### Convention providing a Uniform Law for Bills of Exchange and Promissory Notes (Geneva, 7 June 1930)
+
+status: 
+
+https://treaties.un.org/pages/LONViewDetails.aspx?src=LON&id=552&chapter=30&clang=_en 
+
+https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/LON/PARTII-10.en.pdf 
+
+official publication: 
+
+https://treaties.un.org/doc/Publication/UNTS/LON/Volume%20143/v143.pdf 
+
+text: 
+
+https://www.jus.uio.no/lm/bills.of.exchange.and.promissory.notes.convention.1930/doc.html 
+
+>  "A bill of exchange contains: 1. The term 'bill of exchange' inserted in the body of the instrument and expressed in the language employed in drawing up the instrument;"
+
+### Convention for the Settlement of Certain Conflicts of Laws in Connection with Bills of Exchange and Promissory Notes 
+
+text: https://www.jus.uio.no/english/services/library/treaties/09/9-03/exchange-notes.xml 
+
+### The United Nations Convention on the Use of Electronic Communications in International Contracts (the "Electronic Communications Convention", or ECC) 
+
+information: 
+
+https://en.wikipedia.org/wiki/Electronic_Communications_Convention  
+
+http://www.uncitral.org/uncitral/en/uncitral_texts/electronic_commerce/2005Convention.html 
+
+status: 
+
+https://treaties.un.org/Pages/ViewDetails.aspx?src=IND&mtdsg_no=X-18&chapter=10&lang=en 
+
+http://www.uncitral.org/uncitral/en/uncitral_texts/electronic_commerce/2005Convention_status.html
+
+## U.K. 
+
+[Bills of Exchange Act 1882](http://www.legislation.gov.uk/ukpga/Vict/45-46/61/contents)
+
+> "A bill of exchange is an unconditional order in writing" 
+
+[Electronic Commerce: Formal Requirements in Commercial Transactions, advice from The Law Commission](https://s3-eu-west-2.amazonaws.com/lawcom-prod-storage-11jsxou24uy7q/uploads/2015/09/electronic_commerce_advice.pdf)
+
+[Commercial Law: Text, Cases, and Materials](https://www.amazon.com/Commercial-Law-Materials-Blackstones-Statutes/dp/0199692084/), see also https://global.oup.com/academic/product/commercial-law-9780199692088?cc=il&lang=en& , on electronic bill of exchange see p. 663 
+
+'The negotiable cow': https://en.wikipedia.org/wiki/Board_of_Inland_Revenue_v_Haddock  
+
+## Germany 
+
+Eckpunkte für die regulatorische Behandlung von elektronischen Wertpapieren und Krypto-Token: 
+https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Internationales_Finanzmarkt/2019-03-08-eckpunkte-elektronische-wertpapiere.html 
+
+https://de.wikipedia.org/wiki/Wechsel_(Urkunde)
+
+## U.S. 
+
+[Uniform Commercial Code › U.C.C. - ARTICLE 3 - NEGOTIABLE INSTRUMENTS (2002) › PART 1. GENERAL PROVISIONS AND DEFINITIONS › § 3-104. NEGOTIABLE INSTRUMENT](https://www.law.cornell.edu/ucc/3/3-104 )
+
+> § 3-104. NEGOTIABLE INSTRUMENT.
+
+> (a) Except as provided in subsections (c) and (d), "negotiable instrument" means an unconditional promise or order to pay a fixed amount of money, with or without interest or other charges described in the promise or order, if it:
+
+> (1) is payable to bearer or to order at the time it is issued or first comes into possession of a holder;
+
+> (2) is payable on demand or at a definite time; and
+
+> (3) does not state any other undertaking or instruction by the person promising or ordering payment to do any act in addition to the payment of money, but the promise or order may contain (i) an undertaking or power to give, maintain, or protect collateral to secure payment, (ii) an authorization or power to the holder to confess judgment or realize on or dispose of collateral, or (iii) a waiver of the benefit of any law intended for the advantage or protection of an obligor.
+
+> (b) "Instrument" means a negotiable instrument.
+
+> (c) An order that meets all of the requirements of subsection (a), except paragraph (1), and otherwise falls within the definition of "check" in subsection (f) is a negotiable instrument and a check.
+
+> (d) A promise or order other than a check is not an instrument if, at the time it is issued or first comes into possession of a holder, it contains a conspicuous statement, however expressed, to the effect that the promise or order is not negotiable or is not an instrument governed by this Article.
+
+> (e) An instrument is a "note" if it is a promise and is a "draft" if it is an order. If an instrument falls within the definition of both "note" and "draft," a person entitled to enforce the instrument may treat it as either.
+
+> (f) "Check" means (i) a draft, other than a documentary draft, payable on demand and drawn on a bank or (ii) a cashier's check or teller's check. An instrument may be a check even though it is described on its face by another term, such as "money order."
+
+## Singapore 
+
+Law: https://sso.agc.gov.sg/Act/ETA2010 - art 4(1)
+
+> "4.—(1)  The provisions of this Act specified in the first column of the First Schedule shall not apply to any rule of law requiring writing or signatures in any of the matters specified in the second column of that Schedule." 
+
+First schedule, p 2: 
+
+> "Part II" : "Negotiable instruments, documents of title, bills of exchange, promissory notes, consignment notes, bills of lading, warehouse receipts or any transferable document or instrument that entitles the bearer or beneficiary to claim the delivery of goods or the payment of a sum of money" 
+
+_In short: electronic bills of exchange are not allowed in Singapore_
+
+## Australia 
+
+Gamertsfelder, Leif "Electronic Bills of Exchange: Will the Current Law Recognise Them?", 1998, UNSWLawJl 50; (1998) 21(2) UNSW Law Journal 566 http://www.austlii.edu.au/au/journals/UNSWLJ/1998/50.html 
+
+## China 
+
+ICBC (China Bank) Moves Aggressively on Electronic Bill of Exchange Business : http://www.icbc.com.cn/ICBC/ICBC%20NEWS/icbc%20moves%20aggressively%20on%20electronic%20bill%20of%20exchange%20business.htm  
+ 
+## Ukraine 
+
+[Закон України "Про обіг векселів в Україні](http://search.ligazakon.ua/l_doc2.nsf/link1/T012374.html)
+
+In short: _Ukrainian legislation allows electronic bills of exchange and promissory notes, but with restrictions_
+
+[КОНВЕНЦІЯ, якою запроваджено Уніфікований закон про переказні векселі та прості векселі](http://search.ligazakon.ua/l_doc2.nsf/link1/MU30K02U.html) 
+
+[Конвенція про врегулювання деяких колізій законів про переказні векселі та прості векселі](https://zakon.rada.gov.ua/laws/show/995_007)
+
+[ЗАКОН УКРАЇНИ Про міжнародні договори України](http://search.ligazakon.ua/l_doc2.nsf/link1/T041906.html) 
+
+See also: 
+https://www.facebook.com/viktor.ageyev/posts/10219075225535322 (very interesting discussion in Ukrainian and partly in Russian)
+
+## Russia 
+
+[Женевская конвенция 1930 года, имеющая целью разрешение некоторых коллизий законов о переводных и простых векселях](http://docs.cntd.ru/document/1900741)
+
+[Федеральный закон от 11 марта 1997 г. N 48-ФЗ "О переводном и простом векселе"](http://ivo.garant.ru/#/document/10200157/paragraph/29:0): 
+
+> Статья 4. Переводной и простой вексель должен быть составлен только на бумаге (бумажном носителе).
+
+[Постановление Пленума Верховного Суда РФ N 33, Пленума ВАС РФ N 14 от 04.12.2000 "О некоторых вопросах практики рассмотрения споров, связанных с обращением векселей"](http://www.consultant.ru/document/cons_doc_LAW_29938/)
+
+[Постановление Пленума Верховного Суда РФ N 3, Пленума ВАС РФ N 1 от 05.02.1998 (ред. от 27.12.2016) "О некоторых вопросах применения Федерального закона "О переводном и простом векселе"](http://www.consultant.ru/document/cons_doc_LAW_18029/)
+
+## See also: 
+
+[Code Is Not Law: The Legal Background for Trade Finance Using Blockchain. R3 Reportswith Shearman & Sterling LLP and BAFT](https://www.r3.com/wp-content/uploads/2018/07/Code_Is_Not_Law_R3_2_3.pdf)

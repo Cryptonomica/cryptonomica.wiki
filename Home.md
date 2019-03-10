@@ -54,3 +54,8 @@ See also:
 For notaries:
 
 Please be advised, that you can refer to [Video manuals for notaries](Video-Manuals-for-notaries)
+
+-------------------------------------- 
+
+Electronic bills of exchange (drafts) and promissory notes ([negotiable instruments](https://en.wikipedia.org/wiki/Negotiable_instrument)) on blockchain: 
+[Cryptonomica bills of exchange](electronic-bills-of-exchange)
