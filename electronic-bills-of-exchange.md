@@ -29,6 +29,10 @@ string public arbitrationAgreement =
 
 ```
 
+**Working prototype** on Ethereum Ropsten TestNet : 
+https://ropsten.etherscan.io/address/0xa535386ffa1019a3816730960eef0f5a88ede4a2#writeContract 
+(requires [Metamask](https://metamask.io) plugin in browser)
+
 See also: 
 
 [Description of the idea for the Global Legal Hackathon 2019 (Israel)](https://www.facebook.com/viktor.ageyev/posts/10219013599714715)
