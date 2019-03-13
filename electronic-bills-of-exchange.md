@@ -3,38 +3,35 @@ Electronic bills of exchange and promissory notes on blockchain
 
 ## Short description of the idea: 
 
-**Introduction**
+### Introduction
 
-        A new project implemented by Cryptonomica® has become a full-fledged digitization of the Obligations market of obligations, which should be implemented on the basis of the Blockchain technology, use of all services previously developed and implemented by Cryptonomica®, including on-line verification for Digital signature users, Smart contracts within arbitration clause, on-line arbitration and arbitral awards enforcement with 3-rd key decision.   
-
-
-**Challenges and goals**
+A new project implemented by Cryptonomica® has become a full-fledged digitization of the Obligations market of obligations, which should be implemented on the basis of the Blockchain technology, use of all services previously developed and implemented by Cryptonomica®, including on-line verification for Digital signature users, Smart contracts within arbitration clause, on-line arbitration and arbitral awards enforcement with 3-rd key decision.   
 
 
-       The market for obligations in different countries usually governed by national regulations and international law, being an object of regulation of various government regulatory agencies. To simplify and speed up the development process, Cryptonomica® has taken the digitalization of Bills of exchange and promissory notes (https://www.investor.gov/protect-your-investments/fraud/types-fraud/promissory-notes) market as a basis (https://www.britannica.com/topic/bill-of-exchange), based on the assumption of such as below:
-•	The theory of promissory notes and Bills of exchange is generally similar in continental and Anglo-Saxon law countries;
-•	Regulation of the market of Bills of exchange and promissory notes (issue, form, turnover) is generally similar in many countries and often meets the requirements of international conventions;
-•	The legislation of most countries does not require obtaining any special licenses or meeting special requirements for issuing and participating in the turnover of Bills of exchange and promissory notes (with the exception of investment securities, other US securities, “bank” Bills of exchange in Eastern Europe, etc.);
-•	Bill of exchange and promissory notes are instruments confirming the undisputed and unconditional commitment.
+### Challenges and goals
+The market for obligations in different countries usually governed by national regulations and international law, being an object of regulation of various government regulatory agencies. To simplify and speed up the development process, Cryptonomica® has taken the digitalization of Bills of exchange and promissory notes (https://www.investor.gov/protect-your-investments/fraud/types-fraud/promissory-notes) market as a basis (https://www.britannica.com/topic/bill-of-exchange), based on the assumption of such as below:
 
+* The theory of promissory notes and Bills of exchange is generally similar in continental and Anglo-Saxon law countries;
+* Regulation of the market of Bills of exchange and promissory notes (issue, form, turnover) is generally similar in many countries and often meets the requirements of international conventions;
+* The legislation of most countries does not require obtaining any special licenses or meeting special requirements for issuing and participating in the turnover of Bills of exchange and promissory notes (with the exception of investment securities, other US securities, “bank” Bills of exchange in Eastern Europe, etc.);
+* Bill of exchange and promissory notes are instruments confirming the undisputed and unconditional commitment.
 
 Often, the Bill of exchange and promissory note market is more hampered by increased demands on the form, the difficulty of confirming the legality and conditions of transfer (for Bills of exchange), special requirements and the difficulty of protesting with the subsequent implementation of the decisions adopted by the courts.
 
-**Solution**
+## Solution
 
-All enlisted problems can be solved using Cryptonomica® service
+All enlisted problems can be solved using Cryptonomica® service.
+
 We provide the next services:
 
-• On-line verification of the digital keys of all participants of the Bill of exchange and promissory note turnover; 
-• Convenient custom shell to fulfill the formal requirements for the content of the Bill of exchange and promissory note; 
-• Ability of customization, taking into account the preliminary selection of ruled legislation in which the Bill of exchange and promissory note is created;
-• Bill of exchange and promissory note as a token with a system for recording its creation and fixing transfer labels and other actions in the public blockchain; 
-• Creating a Smart contract with the possibility of automatic securitization of Bill of exchange and promissory note obligations using cryptocurrencies; 
-• Inclusion of automatically executed arbitration clause in the Smart contract with a link to the current On-line International arbitration court;
-• Providing, using the experience of digitalization of the Bill of exchange and promissory note turnover digitalization for the multiplication of the project to the markets of other types of securities.
+* On-line verification of the digital keys of all participants of the Bill of exchange and promissory note turnover; 
+* Convenient custom interface to fulfil the formal requirements for the content of the Bill of exchange and promissory note; 
+* Ability of customization, taking into account the preliminary selection of ruled legislation in which the Bill of exchange and promissory note is created;
+* Bill of exchange or promissory note is a token on blockchain, that ensures recording its creation, transfers and other actions; 
+* Creating a smart contracts with the possibility back up a a bill of exchange and promissory note with cryptocurrencies; 
+* Inclusion of arbitration clause in the smart contract with a link to our international arbitration court online;
 
-
-We can imagine a smart contract in witch has implemented all the requirements of an 'instrument' as defined in [Geneva Convention]( https://www.jus.uio.no/lm/bills.of.exchange.and.promissory.notes.convention.1930/doc.html ) or of an 'order in writing' as defined in [U.K. Bills of Exchange Act 1882](http://www.legislation.gov.uk/ukpga/Vict/45-46/61/contents), together with the [Cryptonomica arbitration clause](https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/Cryptonomica/Cryptonomica-Arbitration-Rules.EN.clearsigned.md#model-arbitration-clause-for-contracts) 
+We can create a smart contract in witch will be implemented all the requirements of an 'instrument' as defined in [Geneva Convention]( https://www.jus.uio.no/lm/bills.of.exchange.and.promissory.notes.convention.1930/doc.html ) or of an 'order in writing' as defined in [U.K. Bills of Exchange Act 1882](http://www.legislation.gov.uk/ukpga/Vict/45-46/61/contents), together with the [Cryptonomica arbitration clause](https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/Cryptonomica/Cryptonomica-Arbitration-Rules.EN.clearsigned.md#model-arbitration-clause-for-contracts) 
 
 This smart contract can define: 
 
@@ -44,7 +41,7 @@ This smart contract can define:
 (These persons can be presented by address on the blockchain and identified via Cryptonomica.net It should be also stated if he/she is just a physical person, or acts in behalf of a legal person) 
 * Sum to pay, which can be expressed in 1) fiat money, 2) cryptocurrency (ETH), or 3) cryptocurrency at the rate at the exchange rate for fiat currency at the time of payment. If a payment has to be made in cryptocurrency, the person to whom payment is to be made can be represented just by ETH address (payment is public and self-evident)
 
-We also should provide a function for an endorsement. Technically it can be the same as 'transfer' in [ERC20](https://eips.ethereum.org/EIPS/eip-20) token standard. 
+We also may provide a function for an endorsement. Technically it can be the same as 'transfer' in [ERC20](https://eips.ethereum.org/EIPS/eip-20) token standard. 
 It probably better to make endorsements "without recourse", so we can unify bills/notes and make them more convenient for circulation.  In a smart contract we can make other forms of endorsements technically impossible.
 
 We are going to put this in smart contact: 
