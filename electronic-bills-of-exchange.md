@@ -3,6 +3,36 @@ Electronic bills of exchange and promissory notes on blockchain
 
 ## Short description of the idea: 
 
+**Introduction **
+
+
+        A new project implemented by Cryptonomica® has become a full-fledged digitization of the Obligations market of obligations, which should be implemented on the basis of the Blockchain technology, use of all services previously developed and implemented by Cryptonomica®, including on-line verification for Digital signature users, Smart contracts within arbitration clause, on-line arbitration and arbitral awards enforcement with 3-rd key decision.   
+
+**Challenges and goals**
+
+
+       The market for obligations in different countries usually governed by national regulations and international law, being an object of regulation of various government regulatory agencies. To simplify and speed up the development process, Cryptonomica® has taken the digitalization of Bills of exchange and promissory notes (https://www.investor.gov/protect-your-investments/fraud/types-fraud/promissory-notes) market as a basis (https://www.britannica.com/topic/bill-of-exchange), based on the assumption of such as below:
+•	The theory of promissory notes and Bills of exchange is generally similar in continental and Anglo-Saxon law countries;
+•	Regulation of the market of Bills of exchange and promissory notes (issue, form, turnover) is generally similar in many countries and often meets the requirements of international conventions;
+•	The legislation of most countries does not require obtaining any special licenses or meeting special requirements for issuing and participating in the turnover of Bills of exchange and promissory notes (with the exception of investment securities, other US securities, “bank” Bills of exchange in Eastern Europe, etc.);
+•	Bill of exchange and promissory notes are instruments confirming the undisputed and unconditional commitment.
+
+
+Often, the Bill of exchange and promissory note market is more hampered by increased demands on the form, the difficulty of confirming the legality and conditions of transfer (for Bills of exchange), special requirements and the difficulty of protesting with the subsequent implementation of the decisions adopted by the courts.
+
+**All enlisted problems can be solved using Cryptonomica® service**
+
+We provide the next services:
+
+• On-line verification of the digital keys of all participants of the Bill of exchange and promissory note turnover; 
+• Convenient custom shell to fulfill the formal requirements for the content of the Bill of exchange and promissory note; 
+• Ability of customization, taking into account the preliminary selection of ruled legislation in which the Bill of exchange and promissory note is created;
+• Bill of exchange and promissory note as a token with a system for recording its creation and fixing transfer labels and other actions in the public blockchain; 
+• Creating a Smart contract with the possibility of automatic securitization of Bill of exchange and promissory note obligations using cryptocurrencies; 
+• Inclusion of automatically executed arbitration clause in the Smart contract with a link to the current On-line International arbitration court;
+• Providing, using the experience of digitalization of the Bill of exchange and promissory note turnover digitalization for the multiplication of the project to the markets of other types of securities.
+
+
 We can imagine a smart contract in witch has implemented all the requirements of an 'instrument' as defined in [Geneva Convention]( https://www.jus.uio.no/lm/bills.of.exchange.and.promissory.notes.convention.1930/doc.html ) or of an 'order in writing' as defined in [U.K. Bills of Exchange Act 1882](http://www.legislation.gov.uk/ukpga/Vict/45-46/61/contents), together with the [Cryptonomica arbitration clause](https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/Cryptonomica/Cryptonomica-Arbitration-Rules.EN.clearsigned.md#model-arbitration-clause-for-contracts) 
 
 This smart contract can define: 
