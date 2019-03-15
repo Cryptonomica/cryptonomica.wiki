@@ -42,3 +42,9 @@ To be easy readable by human, information about the key can be reduced to the ke
 Key fingerprint is different for each key. *To verify the signature is sufficient to ensure that the key with specific fingerprint belongs to a particular person*.
 
 Cryptonomica offers for the market the first legally relevant system of public key's certification, that can be run around the world.
+
+----------------------------
+
+See also: 
+
+['Anatomy of a GPG Key' by David Steele](https://davesteele.github.io/gpg/2014/09/20/anatomy-of-a-gpg-key/)
