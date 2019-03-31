@@ -1,6 +1,10 @@
 
 [GnuPG](https://en.wikipedia.org/wiki/GNU_Privacy_Guard) is a free and open sourced implementations of [OpenPGP standard](https://tools.ietf.org/html/rfc4880). 
 
+If you have a UNIX system ([macOS](https://en.wikipedia.org/wiki/MacOS) or [Linux](https://en.wikipedia.org/wiki/Linux)) you probably already have gpg (or gpg2) command available in command line (console).
+
+For Windows see: []() or/and [Practical Introduction to GNU Privacy Guard in Windows](https://www.glump.net/howto/cryptography/practical-introduction-to-gnu-privacy-guard-in-windows) by [Brendan Kidwell](ttps://www.glump.net/about)
+
 ### Check if you have gpg (GnuPG) installed in your system: 
 
 ```sh
