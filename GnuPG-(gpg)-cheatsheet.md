@@ -1,3 +1,11 @@
+
+[GnuPG](https://en.wikipedia.org/wiki/GNU_Privacy_Guard) is a free and open sourced implementations of [OpenPGP standard](https://tools.ietf.org/html/rfc4880). 
+
+### Check if you have gpg (GnuPG) installed in your system: 
+
+```sh
+gpg --version
+```
 ### Generate a key: 
 ```sh
 gpg --gen-key
