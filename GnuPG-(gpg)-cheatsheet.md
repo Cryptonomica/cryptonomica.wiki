@@ -12,7 +12,7 @@ gpg --list-secret-keys
 ```sh
 gpg -ao publickey.asc --export user@host.com
 ```
-options: 
+**options**:
 
 user@host.com : your email address (replace with actual email used in your key certificate)
 
