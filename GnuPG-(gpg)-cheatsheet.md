@@ -2,7 +2,7 @@
 ```sh
 gpg --gen-key
 ```
-by default keys are stored in 
+by default keys are stored in ${HOME}/.gnupg/
 ### List (show) keys: 
 ```sh
 gpg --list-public-keys
