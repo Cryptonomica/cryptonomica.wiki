@@ -177,6 +177,14 @@ Gamertsfelder, Leif "Electronic Bills of Exchange: Will the Current Law Recognis
 
 ICBC (China Bank) Moves Aggressively on Electronic Bill of Exchange Business : http://www.icbc.com.cn/ICBC/ICBC%20NEWS/icbc%20moves%20aggressively%20on%20electronic%20bill%20of%20exchange%20business.htm  
  
+### South Korea 
+
+An electronic note or electronic bill (전자어음/電子期票) is a promissory note (약속어음/期票) issued and used in an electronic manner since January 1, 2005.
+
+In March 2004, the Issuance and Distribution of Electronic Bills Act ([the "Electronic Note Act", 전자어음의 발행 및 유통에 관한 법률](http://law.go.kr/engLsSc.do?tabMenuId=tab45&query=%EC%A0%84%EC%9E%90%EC%96%B4%EC%9D%8C%EC%9D%98%20%EB%B0%9C%ED%96%89%20%EB%B0%8F%20%EC%9C%A0%ED%86%B5%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0)) was enacted to facilitate electronic payment of B2B e-Commerce and to avoid some problems related with paper-based promissory notes.
+
+See: [Electronic note](http://koreanlii.or.kr/w/index.php/Electronic_note) on [KoreanLII: Korean Law via the Internet](http://koreanlii.or.kr)
+
 ### Ukraine 
 
 [Закон України "Про обіг векселів в Україні"](http://search.ligazakon.ua/l_doc2.nsf/link1/T012374.html)
