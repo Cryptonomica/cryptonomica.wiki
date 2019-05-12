@@ -5,18 +5,17 @@ Electronic bills of exchange and promissory notes on blockchain
 
 ### Introduction
 
-A new project implemented by Cryptonomica® has become a full-fledged digitization of the Obligations market of obligations, which should be implemented on the basis of the Blockchain technology, use of all services previously developed and implemented by Cryptonomica®, including on-line verification for Digital signature users, Smart contracts within arbitration clause, on-line arbitration and arbitral awards enforcement with 3-rd key decision.   
-
+Cryptonomica® is working on a full-fledged digitization of the market of obligations, which should be implemented on the basis of the Blockchain technology, use of the services previously developed and implemented by Cryptonomica®, including on-line identity verification, smart contracts based arbitration clause, on-line arbitration and arbitral awards enforcement with 3-rd key decision.   
 
 ### Challenges and goals
-The market for obligations in different countries usually governed by national regulations and international law, being an object of regulation of various government regulatory agencies. To simplify and speed up the development process, Cryptonomica® has taken the digitalization of Bills of exchange and promissory notes (https://www.investor.gov/protect-your-investments/fraud/types-fraud/promissory-notes) market as a basis (https://www.britannica.com/topic/bill-of-exchange), based on the assumption of such as below:
+The market for obligations in different countries usually governed by national regulations and, partially, by international law, being an object of regulation of various government regulatory agencies. To simplify and speed up the development process, Cryptonomica® has taken the digitization of bills of exchange and promissory notes market based on following assumptions:
 
-* The theory of promissory notes and Bills of exchange is generally similar in continental and Anglo-Saxon law countries;
-* Regulation of the market of Bills of exchange and promissory notes (issue, form, turnover) is generally similar in many countries and often meets the requirements of international conventions;
-* The legislation of most countries does not require obtaining any special licenses or meeting special requirements for issuing and participating in the turnover of Bills of exchange and promissory notes (with the exception of investment securities, other US securities, “bank” Bills of exchange in Eastern Europe, etc.);
+* The theory of promissory notes and Bills of exchange is generally similar in continental law and in common law;
+* Regulation of the market of bills of exchange and promissory notes (issue, form, turnover) is generally similar in many countries and often meets the requirements of international conventions;
+* The legislation of most countries does not require obtaining any special licenses or meeting special requirements for issuing and participating in the turnover of bills of exchange and promissory notes (with the exception of investment securities, other US securities, “bank” bills of exchange in Eastern Europe, etc.);
 * Bill of exchange and promissory notes are instruments confirming the undisputed and unconditional commitment.
 
-Often, the Bill of exchange and promissory note market is more hampered by increased demands on the form, the difficulty of confirming the legality and conditions of transfer (for Bills of exchange), special requirements and the difficulty of protesting with the subsequent implementation of the decisions adopted by the courts.
+Often, bill of exchange and promissory note market is more hampered by increased demands on the form, the difficulty of confirming the legality and conditions of transfer (for bills of exchange), special requirements and the difficulty of protesting with the subsequent implementation of the decisions adopted by the courts.
 
 ## Solution
 
@@ -25,7 +24,7 @@ All enlisted problems can be solved using Cryptonomica® service.
 We provide the next services:
 
 * On-line verification of the digital keys of all participants of the Bill of exchange and promissory note turnover; 
-* Convenient custom interface to fulfil the formal requirements for the content of the Bill of exchange and promissory note; 
+* Convenient custom interface to fulfill the formal requirements for the content of the Bill of exchange and promissory note; 
 * Ability of customization, taking into account the preliminary selection of ruled legislation in which the Bill of exchange and promissory note is created;
 * Bill of exchange or promissory note is a token on blockchain, that ensures recording its creation, transfers and other actions; 
 * Creating a smart contracts with the possibility back up a a bill of exchange and promissory note with cryptocurrencies; 
