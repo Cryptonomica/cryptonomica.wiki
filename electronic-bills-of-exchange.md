@@ -1,32 +1,35 @@
 Electronic bills of exchange and promissory notes on blockchain 
 ===============================================================
 
+Text under development. 
+
+'[Bills of Exchange Factory](https://cryptonomica.net/bills-of-exchange)' dApp ver. 1.0 works on [cryptonomica.net/bills-of-exchange](https://cryptonomica.net/bills-of-exchange)
+
 ## Short description of the idea: 
 
 ### Introduction
 
-Cryptonomica® is working on a full-fledged digitization of the market of obligations, which should be implemented on the basis of the Blockchain technology, use of the services previously developed and implemented by Cryptonomica®, including on-line identity verification, smart contracts based arbitration clause, on-line arbitration and arbitral awards enforcement with 3-rd key decision.   
+[Cryptonomica](https://cryptonomica.net) is working on a full-fledged digitization of the market of negotiable istruments and debts, which should be implemented on the basis of destributed legdger (blockchain) technology, use of the services previously developed and implemented by [Cryptonomica](https://cryptonomica.net), including on-line identity verification, smart contracts based arbitration clause, on-line arbitration and arbitral awards enforcement.   
 
 ### Challenges and goals
-The market for obligations in different countries usually governed by national regulations and, partially, by international law, being an object of regulation of various government regulatory agencies. To simplify and speed up the development process, Cryptonomica® has taken the digitization of bills of exchange and promissory notes market based on following assumptions:
+The market for negotiable instruments in different countries usually governed by national regulations and, partially, by international law, being an object of regulation of various government regulatory agencies. To simplify and speed up the development process, [Cryptonomica](https://cryptonomica.net) has taken the digitization of bills of exchange and promissory notes market based on following assumptions:
 
 * The theory of promissory notes and Bills of exchange is generally similar in continental law and in common law;
 * Regulation of the market of bills of exchange and promissory notes (issue, form, turnover) is generally similar in many countries and often meets the requirements of international conventions;
-* The legislation of most countries does not require obtaining any special licenses or meeting special requirements for issuing and participating in the turnover of bills of exchange and promissory notes (with the exception of investment securities, other US securities, “bank” bills of exchange in Eastern Europe, etc.);
-* Bill of exchange and promissory notes are instruments confirming the undisputed and unconditional commitment.
+* The legislation of most countries does not require obtaining any special licenses or meeting special requirements for issuing, accepting and transfer of bills of exchange and promissory notes (with some exceptions)
 
 Often, bill of exchange and promissory note market is more hampered by increased demands on the form, the difficulty of confirming the legality and conditions of transfer (for bills of exchange), special requirements and the difficulty of protesting with the subsequent implementation of the decisions adopted by the courts.
 
 ## Solution
 
-All enlisted problems can be solved using Cryptonomica® service.
+All enlisted problems can be solved using [Cryptonomica](https://cryptonomica.net) service.
 
 We provide the next services:
 
-* On-line verification of the digital keys of all participants of the Bill of exchange and promissory note turnover; 
-* Convenient custom interface to fulfill the formal requirements for the content of the Bill of exchange and promissory note; 
-* Ability of customization, taking into account the preliminary selection of ruled legislation in which the Bill of exchange and promissory note is created;
-* Bill of exchange or promissory note is a token on blockchain, that ensures recording its creation, transfers and other actions; 
+* On-line verification of the digital keys of all participants of the bill of exchange and promissory note turnover; 
+* Convenient custom interface to fulfill the formal requirements for the content of the bill of exchange and promissory note; 
+* Ability of customization, taking into account the preliminary selection of ruled legislation in which the bill of exchange and promissory note is created;
+* Bill of exchange is an ERC20 token on the Ethereum blockchain, that ensures recording its creation, transfers and other actions; 
 * Creating a smart contracts with the possibility back up a a bill of exchange and promissory note with cryptocurrencies; 
 * Inclusion of arbitration clause in the smart contract with a link to our international arbitration court online;
 
@@ -37,31 +40,21 @@ This smart contract can define:
 * The name of the person who is to pay (drawee). We need a function 'accept', that provides a (digital) signature of the drawee. 
 * The person who issues the bill (drawer). And with blockchain we have a (digital signature) of this person. 
 * The name of the person to whom or to whose order payment is to be made. 
-(These persons can be presented by address on the blockchain and identified via Cryptonomica.net It should be also stated if he/she is just a physical person, or acts in behalf of a legal person) 
+(These persons can be presented by address on the blockchain and identified via [Cryptonomica.net](https://cryptonomica.net) It should be also stated if he/she is just a physical person, or acts in behalf of a legal person) 
 * Sum to pay, which can be expressed in 1) fiat money, 2) cryptocurrency (ETH), or 3) cryptocurrency at the rate at the exchange rate for fiat currency at the time of payment. If a payment has to be made in cryptocurrency, the person to whom payment is to be made can be represented just by ETH address (payment is public and self-evident)
 
 We also may provide a function for an endorsement. Technically it can be the same as 'transfer' in [ERC20](https://eips.ethereum.org/EIPS/eip-20) token standard. 
 It probably better to make endorsements "without recourse", so we can unify bills/notes and make them more convenient for circulation.  In a smart contract we can make other forms of endorsements technically impossible.
 
-We are going to put this in smart contact: 
+We are going to put this in smart contact ([Solidity](https://solidity.readthedocs.io)): 
 
-```solidity
+> string public description = "Every token (ERC20) in this smart contract is a bill of exchange in blank - payable to bearer (bearer is the owner of the Ethereum address witch holds the tokens, or the person he/she represents), but not to order - that means no endorsement possible and the token holder can only transfer the token (bill of exchange in blank) itself.";
 
-string public description = "Every token (ERC20) in this smart contract is a bill of exchange in blank - payable to bearer (bearer is the Ethereum address witch holds the tokens), but not to order - that means no endorsement possible (not to be written on token nor on an allonge) and the token holder can only transfer the token (bill of exchange in blank) itself using transfer or transferFrom functions in this smart contract. In the case of the Ethereum blockchain fork, the blockchain that has the highest hashrate is considered valid, and all others are not considered a valid registry"; 
-                
-string public order = "pay to bearer (tokenholder), but not to order, the sum defined for each token";
-                
-string public arbitrationAgreement =
-                    "Any dispute, controversy or claim arising out of or relating to this bill of exchange, including invalidity thereof and payments based on this bill, shall be settled by arbitration in accordance with the Cryptonomica Arbitration Rules (https://github.com/Cryptonomica/arbitration-rules) in the version in effect at the time of the filing of the claim";
+> string public order = "Pay to bearer (tokenholder), but not to order, the sum defined for every token in currency defined in 'currency' (according to ISO 4217 standard; or XAU for for one troy ounce of gold, XBT or BTC for Bitcoin, ETH for Ether, DASH for Dash, ZEC for Zcash, XRP for Ripple, XMR for Monero, [xEUR](https://xeuro.online) for [xEuro](https://xeuro.online/))";
 
-```
-
-**Working prototype** on Ethereum Ropsten TestNet : 
-
-https://ropsten.etherscan.io/address/0xa535386ffa1019a3816730960eef0f5a88ede4a2#writeContract 
-
-(requires [Metamask](https://metamask.io) plugin in browser)
-
+> string public disputeResolutionAgreement =
+    "Any dispute, controversy or claim arising out of or relating to this bill(s) of exchange, including invalidity thereof and payments based on this bill(s), shall be settled by arbitration in accordance with the Cryptonomica Arbitration Rules (https://github.com/Cryptonomica/arbitration-rules) in the version in effect at the time of the filing of the claim. In the case of the Ethereum blockchain fork, the blockchain that has the highest hashrate is considered valid, and all others are not considered a valid registry; bill payment settles bill even if valid blockchain (hashrate) changes after the payment. All Ethereum test networks are not valid registries.";
+ 
 *See also*: 
 
 [Description of the idea for the Global Legal Hackathon 2019 (Israel)](https://www.facebook.com/viktor.ageyev/posts/10219013599714715)
@@ -213,4 +206,4 @@ https://www.facebook.com/viktor.ageyev/posts/10219075225535322 (very interesting
 
 ### See also: 
 
-[Code Is Not Law: The Legal Background for Trade Finance Using Blockchain. R3 Reportswith Shearman & Sterling LLP and BAFT](https://www.r3.com/wp-content/uploads/2018/07/Code_Is_Not_Law_R3_2_3.pdf)
+[Code Is Not Law: The Legal Background for Trade Finance Using Blockchain. R3 Reportswith Shearman & Sterling LLP and BAFT](https://www.jdsupra.com/legalnews/code-is-not-law-the-legal-background-70089/)
