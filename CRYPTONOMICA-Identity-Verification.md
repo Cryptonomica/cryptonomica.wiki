@@ -205,4 +205,19 @@ Our service works on [Google App Engine](https://cloud.google.com/appengine/), a
 
 Cryptonomica was selected as one of the world’s best legal innovations and supported by [The Hague Institute for Innovation of Law](http://www.hiil.org)
 
-Cryptonomica is a member of [Oracle Scaleup Ecosystem](https://www.oracle.com/startup/), [Startup with IBM Program](https://developer.ibm.com/startups/) and supported by [Amazon Activate for Startups](https://aws.amazon.com/activate/)
+Cryptonomica is a member of [Oracle Scaleup Ecosystem](https://www.oracle.com/startup/), [Startup with IBM Program](https://developer.ibm.com/startups/) and supported by [Amazon Activate for Startups](https://aws.amazon.com/activate/) 
+
+# Examples 
+
+See how Cryptonomica identity verification implemented on: 
+
+https://xeuro.online
+
+https://stex.com 
+
+https://sonm.com 
+
+https://verisafe.io 
+
+https://zeusfundme.com
+
