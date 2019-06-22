@@ -123,7 +123,9 @@ http://www.uncitral.org/uncitral/en/uncitral_texts/electronic_commerce/2005Conve
 Eckpunkte für die regulatorische Behandlung von elektronischen Wertpapieren und Krypto-Token: 
 https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Internationales_Finanzmarkt/2019-03-08-eckpunkte-elektronische-wertpapiere.html 
 
-https://de.wikipedia.org/wiki/Wechsel_(Urkunde)
+https://de.wikipedia.org/wiki/Wechsel_(Urkunde) 
+
+[Wechselgesetz](https://de.wikipedia.org/wiki/Wechselgesetz) (Bills of Exchange Act) 1933, text : https://www.gesetze-im-internet.de/wg/ 
 
 ### U.S. 
 
