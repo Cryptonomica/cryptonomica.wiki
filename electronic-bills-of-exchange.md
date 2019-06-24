@@ -92,6 +92,8 @@ https://www.jus.uio.no/lm/bills.of.exchange.and.promissory.notes.convention.1930
 
 text: https://www.jus.uio.no/english/services/library/treaties/09/9-03/exchange-notes.xml 
 
+status: https://treaties.un.org/Pages/LONViewDetails.aspx?src=LON&id=550&chapter=30&clang=_en 
+
 #### The United Nations Convention on the Use of Electronic Communications in International Contracts (the "Electronic Communications Convention", or ECC) 
 
 information: 
