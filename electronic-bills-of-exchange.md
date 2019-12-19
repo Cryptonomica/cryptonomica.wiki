@@ -9,7 +9,7 @@ Text under development.
 
 ### Introduction
 
-[Cryptonomica](https://cryptonomica.net) is working on a full-fledged digitization of the market of negotiable istruments and debts, which should be implemented on the basis of destributed legdger (blockchain) technology, use of the services previously developed and implemented by [Cryptonomica](https://cryptonomica.net), including on-line identity verification, smart contracts based arbitration clause, on-line arbitration and arbitral awards enforcement.   
+[Cryptonomica](https://cryptonomica.net) is working on a full-fledged digitization of the market of negotiable instruments and debts, which should be implemented on the basis of distributed ledger (blockchain) technology, use of the services previously developed and implemented by [Cryptonomica](https://cryptonomica.net), including on-line identity verification, smart contracts based arbitration clause, on-line arbitration and arbitral awards enforcement.   
 
 ### Challenges and goals
 The market for negotiable instruments in different countries usually governed by national regulations and, partially, by international law, being an object of regulation of various government regulatory agencies. To simplify and speed up the development process, [Cryptonomica](https://cryptonomica.net) has taken the digitization of bills of exchange and promissory notes market based on following assumptions:
@@ -134,24 +134,88 @@ https://de.wikipedia.org/wiki/Wechsel_(Urkunde)
 [Uniform Commercial Code › U.C.C. - ARTICLE 3 - NEGOTIABLE INSTRUMENTS (2002) › PART 1. GENERAL PROVISIONS AND DEFINITIONS › § 3-104. NEGOTIABLE INSTRUMENT](https://www.law.cornell.edu/ucc/3/3-104 )
 
 > § 3-104. NEGOTIABLE INSTRUMENT.
-
+> 
 > (a) Except as provided in subsections (c) and (d), "negotiable instrument" means an unconditional promise or order to pay a fixed amount of money, with or without interest or other charges described in the promise or order, if it:
-
+> 
 > (1) is payable to bearer or to order at the time it is issued or first comes into possession of a holder;
-
+> 
 > (2) is payable on demand or at a definite time; and
-
+> 
 > (3) does not state any other undertaking or instruction by the person promising or ordering payment to do any act in addition to the payment of money, but the promise or order may contain (i) an undertaking or power to give, maintain, or protect collateral to secure payment, (ii) an authorization or power to the holder to confess judgment or realize on or dispose of collateral, or (iii) a waiver of the benefit of any law intended for the advantage or protection of an obligor.
-
+> 
 > (b) "Instrument" means a negotiable instrument.
-
+> 
 > (c) An order that meets all of the requirements of subsection (a), except paragraph (1), and otherwise falls within the definition of "check" in subsection (f) is a negotiable instrument and a check.
-
+> 
 > (d) A promise or order other than a check is not an instrument if, at the time it is issued or first comes into possession of a holder, it contains a conspicuous statement, however expressed, to the effect that the promise or order is not negotiable or is not an instrument governed by this Article.
-
+> 
 > (e) An instrument is a "note" if it is a promise and is a "draft" if it is an order. If an instrument falls within the definition of both "note" and "draft," a person entitled to enforce the instrument may treat it as either.
-
+> 
 > (f) "Check" means (i) a draft, other than a documentary draft, payable on demand and drawn on a bank or (ii) a cashier's check or teller's check. An instrument may be a check even though it is described on its face by another term, such as "money order."
+
+[U.S. Code Title 15. COMMERCE AND TRADE Chapter 96. ELECTRONIC SIGNATURES IN GLOBAL AND NATIONAL COMMERCE Subchapter II. TRANSFERABLE RECORDS Section 7021. Transferable records](https://www.law.cornell.edu/uscode/text/15/7021)
+
+> (a) Definitions
+>
+> For purposes of this section:
+>
+> (1) Transferable recordThe term “transferable record” means an electronic record that—
+>
+> (A) would be a note under Article 3 of the Uniform Commercial Code if the electronic record were in writing;
+>
+> (B) the issuer of the electronic record expressly has agreed is a transferable record; and
+>
+> (C) relates to a loan secured by real property.
+>
+> A transferable record may be executed using an electronic signature.
+> 
+> (2) Other definitions
+>
+> The terms “electronic record”, “electronic signature”, and “person” have the same meanings provided in section 7006 of this title.
+>
+> (b) Control
+>
+> A person has control of a transferable record if a system employed for evidencing the transfer of interests in the transferable record reliably establishes that person as the person to which the transferable record was issued or transferred.
+>
+> (c) ConditionsA system satisfies subsection (b), and a person is deemed to have control of a transferable record, if the transferable record is created, stored, and assigned in such a manner that—
+>
+> (1) a single authoritative copy of the transferable record exists which is unique, identifiable, and, except as otherwise provided in paragraphs (4), (5), and (6), unalterable;
+>
+> (2) the authoritative copy identifies the person asserting control as—
+>
+> (A) the person to which the transferable record was issued; or
+>
+> (B) if the authoritative copy indicates that the transferable record has been transferred, the person to which the transferable record was most recently transferred;
+>
+> (3) the authoritative copy is communicated to and maintained by the person asserting control or its designated custodian;
+>
+> (4) copies or revisions that add or change an identified assignee of the authoritative copy can be made only with the consent of the person asserting control;
+>
+> (5) each copy of the authoritative copy and any copy of a copy is readily identifiable as a copy that is not the authoritative copy; and
+>
+> (6) any revision of the authoritative copy is readily identifiable as authorized or unauthorized.
+>
+> (d) Status as holder
+>
+> Except as otherwise agreed, a person having control of a transferable record is the holder, as defined in section 1–201(20) of the Uniform Commercial Code, of the transferable record and has the same rights and defenses as a holder of an equivalent record or writing under the Uniform Commercial Code, including, if the applicable statutory requirements under section 3–302(a), 9–308, or revised section 9–330 of the Uniform Commercial Code are satisfied, the rights and defenses of a holder in due course or a purchaser, respectively. Delivery, possession, and endorsement are not required to obtain or exercise any of the rights under this subsection.
+>
+> (e) Obligor rights
+>
+> Except as otherwise agreed, an obligor under a transferable record has the same rights and defenses as an equivalent obligor under equivalent records or writings under the Uniform Commercial Code.
+>
+> (f) Proof of control
+>
+> If requested by a person against which enforcement is sought, the person seeking to enforce the transferable record shall provide reasonable proof that the person is in control of the transferable record. Proof may include access to the authoritative copy of the transferable record and related business records sufficient to review the terms of the transferable record and to establish the identity of the person having control of the transferable record.
+>
+> (g) UCC references
+> 
+> For purposes of this subsection, all references to the Uniform Commercial Code are to the Uniform Commercial Code as in effect in the jurisdiction the law of which governs the transferable record.
+
+#### See also: 
+
+[Electronic Promissory Notes with Electronic Signatures](https://bhw.hrsa.gov/sites/default/files/bhw/electronicpromissory.pdf) for the HPSL/NSL/LDS/PCL Programs by The U.S. Department of Health and Human Services (HHS) 
+
+[ECSI's Electronic Promissory Notes](https://www.ecsi.net/proma3/)
 
 ### Singapore 
 
@@ -167,7 +231,7 @@ _In short: electronic bills of exchange are not allowed in Singapore_
 
 ### Australia 
 
-Gamertsfelder, Leif "Electronic Bills of Exchange: Will the Current Law Recognise Them?", 1998, UNSWLawJl 50; (1998) 21(2) UNSW Law Journal 566 http://www.austlii.edu.au/au/journals/UNSWLJ/1998/50.html 
+Gamertsfelder, Leif "Electronic Bills of Exchange: Will the Current Law Recognize Them?", 1998, UNSWLawJl 50; (1998) 21(2) UNSW Law Journal 566 http://www.austlii.edu.au/au/journals/UNSWLJ/1998/50.html 
 
 ### China 
 
@@ -206,8 +270,10 @@ https://www.facebook.com/viktor.ageyev/posts/10219075225535322 (very interesting
 
 [Постановление Пленума Верховного Суда РФ N 33, Пленума ВАС РФ N 14 от 04.12.2000 "О некоторых вопросах практики рассмотрения споров, связанных с обращением векселей"](http://www.consultant.ru/document/cons_doc_LAW_29938/)
 
-[Постановление Пленума Верховного Суда РФ N 3, Пленума ВАС РФ N 1 от 05.02.1998 (ред. от 27.12.2016) "О некоторых вопросах применения Федерального закона "О переводном и простом векселе"](http://www.consultant.ru/document/cons_doc_LAW_18029/)
+[Постановление Пленума Верховного Суда РФ N 3, Пленума ВАС РФ N 1 от 05.02.1998 (ред. от 27.12.2016) "О некоторых вопросах применения Федерального закона "О переводном и простом векселе"](http://www.consultant.ru/document/cons_doc_LAW_18029/) 
+
+Дмитрий Березин [«Электронный» вексель: будущая реальность или фантастика?](http://www.auver.ru/?document=356&issue=89#.XfrADtl8JhE) 
 
 ### See also: 
 
-[Code Is Not Law: The Legal Background for Trade Finance Using Blockchain. R3 Reportswith Shearman & Sterling LLP and BAFT](https://www.jdsupra.com/legalnews/code-is-not-law-the-legal-background-70089/)
+[Code Is Not Law: The Legal Background for Trade Finance Using Blockchain. R3 Reportswith Shearman & Sterling LLP and BAFT](https://www.jdsupra.com/legalnews/code-is-not-law-the-legal-background-70089/) 
