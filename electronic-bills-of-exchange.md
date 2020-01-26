@@ -159,7 +159,9 @@ https://de.wikipedia.org/wiki/Wechsel_(Urkunde)
 >
 > For purposes of this section:
 >
-> (1) Transferable recordThe term “transferable record” means an electronic record that—
+> (1) Transferable record
+> 
+> The term “transferable record” means an electronic record that—
 >
 > (A) would be a note under Article 3 of the Uniform Commercial Code if the electronic record were in writing;
 >
@@ -177,7 +179,9 @@ https://de.wikipedia.org/wiki/Wechsel_(Urkunde)
 >
 > A person has control of a transferable record if a system employed for evidencing the transfer of interests in the transferable record reliably establishes that person as the person to which the transferable record was issued or transferred.
 >
-> (c) ConditionsA system satisfies subsection (b), and a person is deemed to have control of a transferable record, if the transferable record is created, stored, and assigned in such a manner that—
+> (c) Conditions
+> 
+> A system satisfies subsection (b), and a person is deemed to have control of a transferable record, if the transferable record is created, stored, and assigned in such a manner that—
 >
 > (1) a single authoritative copy of the transferable record exists which is unique, identifiable, and, except as otherwise provided in paragraphs (4), (5), and (6), unalterable;
 >
