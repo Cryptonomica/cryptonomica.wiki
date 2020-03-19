@@ -17,13 +17,9 @@ protect it with password and never send it via Internet or public networks.
 
 2) Press "Register" button on our keys server and login with Google account.
 
-3) Upload your [public OpenPGP](Public-PGP-Key) Key and some information about you (birth-date - as in your passport)
+3) Upload your [public OpenPGP](Public-PGP-Key) key (public key certificate)  and some information about you (birth-date - as in your passport)
 
-4) Verify your uploaded key.
-
-For verification you have to contact Cryptonomica accredited notary or authorized Cryptonomica officer,
-meet him/her in person and provide appropriate documents (not needed for sandbox server - just contact him over the Internet).
-You can find find accredited notaries on our server.
+4) Verify your uploaded key online.
 
 -----------------------------
 
