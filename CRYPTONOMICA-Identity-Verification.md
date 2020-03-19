@@ -46,15 +46,15 @@ Cryptonomica provides the most advanced online identity verification procedure o
 
 ## Step 0
 
-User has to log in to Cryptonomica [webapp](https://cryptonomica.net) with Google account (any email can be used to create Google account) 
-Cryptonomica saves user email, google id, IP, browser and OS information. 
+User has to log in to Cryptonomica [webapp](https://cryptonomica.net) with Google account (any email can be used to create Google account) and upload his/her public key certificate([Public PGP key](Public-PGP-Key)).
+Cryptonomica also saves user's email, google id, IP, browser and OS information. 
 
 ## Step 1
 
 User has to provide two personal identifications documents. 
 First: passport, this have to be passport with information on English. 
 Second: another document containing a photo, first and last name in English and birth date, usually driving license. 
-Documents have to be in color, and in good quality.
+Documents have to be in colour, and in good quality.
 
 ## Step 2
 
