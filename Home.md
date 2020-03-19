@@ -11,9 +11,7 @@ For the idea and project description see: [Cryptonomica White Paper](Cryptonomic
 
 [Public OpenPGP Key](Public-PGP-Key) should have one user ID with fist name, last name (first - first name, than last name, and exactly as in your passport) and user e-mail. E-mail in the key should be the same as in Google account, that you use to login to Cryptonomica server  (You can have [Google account](https://accounts.google.com/signupwithoutgmail) with any e-mail, or just use @gmail.com - remember you can have as many Google accounts as you want)
 
-We do not provide key generation, and never touch your private key,
-you should generate your key on device that only you have access to,
-protect it with password and never send it via Internet or public networks.
+You should generate your key on device that only you have access to, protect it with password and never send it via Internet or public networks.
 
 2) Press "Register" button on our keys server and login with Google account.
 
