@@ -46,7 +46,7 @@ Cryptonomica provides the most advanced online identity verification procedure o
 
 ## Step 0
 
-User has to log in to Cryptonomica [webapp](https://cryptonomica.net) with Google account (any email can be used to create Google account) and upload his/her public key certificate([Public PGP key](Public-PGP-Key)).
+User has to log in to Cryptonomica [webapp](https://cryptonomica.net) with Google account (any email can be used to create Google account) and upload his/her public key certificate ([public PGP key](Public-PGP-Key)).
 Cryptonomica also saves user's email, google id, IP, browser and OS information. 
 
 ## Step 1
