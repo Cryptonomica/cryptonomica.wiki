@@ -196,6 +196,16 @@ You can obtain user information directly from [our smart contract](https://ether
 
 See how it implemented in [SONM](https://sonm.com) service: [docs.sonm.com/how-to/how-to-pass-kyc-by-cryptonomica](https://docs.sonm.com/how-to/how-to-pass-kyc-by-cryptonomica)
 
+# Digital signatures 
+
+User can sing and encrypt documents (texts) using his/her verified keys. 
+
+We have also webapps for signing and signature verification with [OpenPGP](https://cryptonomica.net/#!/openPGPOnline) and [Ethereum](https://cryptonomica.net/eth-sign) keys.
+
+# Legally binding contracts. 
+
+Users can put in contracts signed with keys verified by Cryptonomica our recommended [arbitration clause](https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/Cryptonomica/Cryptonomica-Arbitration-Rules.EN.clearsigned.md#model-arbitration-clause-for-contracts). In this case contracts will be legally enforceable via our [court of arbitration](https://cryptonomica.net/#!/arbitration).
+
 # Security and scalability
 
 Our service works on [Google App Engine](https://cloud.google.com/appengine/), all data stored on [Google Cloud Datastore](https://cloud.google.com/datastore/), video and image files stored on [Google Cloud Storage](https://cloud.google.com/storage/). We use google login system, the same that used by Gmail, Youtube and others. This ensures maximum security and scalability. 
