@@ -7,7 +7,7 @@ For the idea and project description see: [Cryptonomica White Paper](Cryptonomic
 **How to start** (see also [Video Manuals for users](Video-Manuals-for-users)):
 
 1) Generate your OpenPGP keys using
-[recommended software](https://github.com/Cryptonomica/arbitration-rules/blob/master/Arbitration_Rules/IACC/IACC-Arbitration-Rules.EN.signed.md#recommended-pgp-software).
+[recommended software](Recommended-software).
 
 [Public OpenPGP Key](Public-PGP-Key) should have one user ID with fist name, last name (first - first name, than last name, and exactly as in your passport) and user e-mail. E-mail in the key should be the same as in Google account, that you use to login to Cryptonomica server  (You can have [Google account](https://accounts.google.com/signupwithoutgmail) with any e-mail, or just use @gmail.com - remember you can have as many Google accounts as you want)
 
